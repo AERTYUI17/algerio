@@ -1,16 +1,14 @@
-# Algerio completion roadmap
+# ALGERIO public platform roadmap
 
-- [ ] Apply Algerio wordmark and blue A favicon throughout public and admin branding
-- [ ] Add owner dashboard and domain claim verification flow
-- [ ] Add sponsor signup, payment, campaign dashboard, and Sponsors Hall
-- [ ] Place all six ad formats and add the unclaimed-site claim entry
-- [ ] Add full-page three-step site submission flow
-- [ ] Complete desktop and mobile navigation
-- [ ] Verify metadata, builds, routes, interactions, and responsive layouts
+- [ ] Build shared bilingual header, search capsule, category rail, cards, and footer
+- [ ] Connect all public sections to the existing live API with honest empty states
+- [ ] Build Home and Explore discovery experiences, filters, sorting, and pagination
+- [ ] Build Nouveautés, site detail, reviews, favorites, claims, and view tracking
+- [ ] Build validated submission flow with existing uploads and submit function
+- [ ] Build Categories, Blog, static pages, Contact, and Favorites
+- [ ] Verify French/Arabic RTL, responsive layouts, metadata, and end-to-end interactions
 
-## New request: platform enrichment and admin management
-- [ ] Clarify which platform icons should become 3D assets and confirm licensed source approach
-- [ ] Clarify the intended Our Products destinations/removal
-- [ ] Add real SEO-ready public pages and richer footer information
-- [ ] Make public content and presentation settings manageable from admin with persistent storage
-- [ ] Validate routes, interactions, SEO metadata, and responsive layouts
+## Constraints
+- Public-facing platform only; do not modify the admin dashboard or database schema.
+- No mock counts, ratings, social proof, screenshots, or fallback listings.
+- Hide carousels and sections with fewer than four eligible real items.
